@@ -10,6 +10,32 @@ LumiPilot is a Windows desktop AI assistant for coding and everyday tasks. Choos
 
 > This repository distributes the Windows app and an early beta Android APK. The app's source code is not published here.
 
+## Download
+
+<p align="center">
+  <a href="https://github.com/lumipilot/LumiPilot/releases/download/v1.0.26/LumiPilot-1.0.26-build3149-windows-x64-setup.exe"><img src="assets/download-windows.svg" alt="Download for Windows" width="300"></a>
+  <a href="https://github.com/lumipilot/LumiPilot/releases/download/android-v1.0.26/LumiPilot-1.0.26-build3149-android.apk"><img src="assets/download-android.svg" alt="Download for Android" width="300"></a>
+</p>
+
+<p align="center">
+  <b>Version 1.0.26</b> · <a href="https://github.com/lumipilot/LumiPilot/releases/download/v1.0.26/LumiPilot-1.0.26-build3149-windows-x64.zip">Portable ZIP for Windows</a> · <a href="#install-on-windows">Install steps</a> · <a href="https://github.com/lumipilot/LumiPilot/releases">All releases</a>
+</p>
+
+## Debugs with you in Visual Studio
+
+LumiPilot does not have to guess from source code alone. It looks at the program that actually stopped.
+
+<p align="center">
+  <img src="assets/visual-studio-debug.png" alt="Visual Studio stopped at a crash, next to LumiPilot explaining the cause from the live debug session" width="860">
+</p>
+
+- **Live Visual Studio sessions** — when your program stops at a breakpoint or an exception, the AI reads its threads, call stacks and variable values directly. No pasting stack traces into a chat. Works with Visual Studio 2022 and 2026 through the included extension.
+- **Crash dumps** — hand over a `.dmp` file and get the function, the source line (with matching PDBs) and the likely cause. Visual Studio is not required.
+- **GPU crashes** — checks device-removed and driver-timeout evidence from the dump, Windows error reports and renderer logs together.
+- **Read-only by design** — the debugger tool never steps, continues, sets breakpoints, changes variables or calls your functions.
+
+To set up the Visual Studio extension, see the last step of [Install on Windows](#install-on-windows).
+
 ## Screenshots
 
 ### Coding sessions
@@ -37,7 +63,7 @@ Browse pages alongside a conversation and ask the assistant to work with web con
   <img src="assets/web.png" alt="An npm package page open beside a conversation comparing packages" width="860">
 </p>
 
-## Download
+## Install on Windows
 
 Get the latest installer or portable ZIP from **[Releases](https://github.com/lumipilot/LumiPilot/releases/latest)**.
 
@@ -61,7 +87,7 @@ If the release is not code-signed, Windows SmartScreen may show a warning on fir
 
 Optional — live Visual Studio debugging: close Visual Studio, run `extras\LumiPilotDebugBridge.vsix` from the extracted folder (Visual Studio 2022 or 2026), then restart Visual Studio. The extension is not signed, so the VSIX installer may warn about it. Crash-dump analysis works without it.
 
-## Download for Android (early beta)
+## Install on Android (early beta)
 
 An early beta of the Android app is available as a free APK that you install directly. Android releases are separate from the Windows releases: their tags are named `android-v<version>` and they are not marked "Latest". Open **[Releases](https://github.com/lumipilot/LumiPilot/releases)** and look for `android-v…`.
 

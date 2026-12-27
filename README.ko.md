@@ -10,6 +10,32 @@ LumiPilot은 코딩과 일상 작업을 돕는 Windows 데스크톱 AI 어시스
 
 > 이 저장소는 Windows 앱과 초기 베타 Android APK를 배포합니다. 앱 소스 코드는 여기에 공개되어 있지 않습니다.
 
+## 다운로드
+
+<p align="center">
+  <a href="https://github.com/lumipilot/LumiPilot/releases/download/v1.0.26/LumiPilot-1.0.26-build3149-windows-x64-setup.exe"><img src="assets/download-windows.ko.svg" alt="Windows용 다운로드" width="300"></a>
+  <a href="https://github.com/lumipilot/LumiPilot/releases/download/android-v1.0.26/LumiPilot-1.0.26-build3149-android.apk"><img src="assets/download-android.ko.svg" alt="Android용 다운로드" width="300"></a>
+</p>
+
+<p align="center">
+  <b>버전 1.0.26</b> · <a href="https://github.com/lumipilot/LumiPilot/releases/download/v1.0.26/LumiPilot-1.0.26-build3149-windows-x64.zip">Windows 포터블 ZIP</a> · <a href="#windows에-설치">설치 방법</a> · <a href="https://github.com/lumipilot/LumiPilot/releases">모든 버전</a>
+</p>
+
+## Visual Studio 디버깅을 함께합니다
+
+LumiPilot은 소스 코드만 보고 추측하지 않아도 됩니다. 실제로 멈춘 프로그램을 들여다봅니다.
+
+<p align="center">
+  <img src="assets/visual-studio-debug.png" alt="충돌 지점에서 멈춘 Visual Studio와, 디버그 세션을 읽고 원인을 설명하는 LumiPilot" width="860">
+</p>
+
+- **실행 중인 Visual Studio 세션** — 프로그램이 중단점이나 예외에서 멈추면 AI가 스레드·호출 스택·변수 값을 직접 읽습니다. 스택 추적을 복사해 붙여넣을 필요가 없습니다. 함께 들어 있는 확장으로 Visual Studio 2022·2026에서 동작합니다.
+- **크래시 덤프** — `.dmp` 파일을 맡기면 함수, 소스 줄(맞는 PDB가 있을 때), 유력한 원인을 알려 줍니다. Visual Studio가 없어도 됩니다.
+- **GPU 크래시** — 덤프, Windows 오류 보고서, 렌더러 로그에서 장치 제거와 드라이버 시간 초과의 증거를 함께 확인합니다.
+- **읽기 전용** — 디버거 도구는 단계 실행·계속 실행·중단점 설정·변수 변경·함수 호출을 하지 않습니다.
+
+Visual Studio 확장 설치 방법은 [Windows에 설치](#windows에-설치)의 마지막 항목을 보세요.
+
 ## 화면 미리보기
 
 ### 코딩 세션
@@ -37,7 +63,7 @@ LumiPilot은 코딩과 일상 작업을 돕는 Windows 데스크톱 AI 어시스
   <img src="assets/web.png" alt="패키지 비교 대화 옆에 npm 패키지 페이지를 연 화면" width="860">
 </p>
 
-## 다운로드
+## Windows에 설치
 
 **[Releases](https://github.com/lumipilot/LumiPilot/releases/latest)** 에서 최신 설치 파일 또는 포터블 ZIP을 받습니다.
 
@@ -61,7 +87,7 @@ LumiPilot은 코딩과 일상 작업을 돕는 Windows 데스크톱 AI 어시스
 
 선택 — Visual Studio 실시간 디버깅: Visual Studio를 닫고, 압축을 푼 폴더의 `extras\LumiPilotDebugBridge.vsix`를 실행한 뒤(Visual Studio 2022·2026) Visual Studio를 다시 엽니다. 확장에 서명이 없어 VSIX 설치 창이 경고할 수 있습니다. 크래시 덤프 분석은 이 확장 없이도 됩니다.
 
-## Android 다운로드 (초기 베타)
+## Android에 설치 (초기 베타)
 
 Android 앱의 초기 베타를 직접 설치하는 무료 APK로 제공합니다. Android 릴리스는 Windows 릴리스와 별개이며, 태그 이름이 `android-v<버전>`이고 "Latest"로 표시되지 않습니다. **[Releases](https://github.com/lumipilot/LumiPilot/releases)** 에서 `android-v…`를 찾으세요.
 
