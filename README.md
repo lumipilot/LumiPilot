@@ -36,6 +36,15 @@ LumiPilot does not have to guess from source code alone. It looks at the program
 
 To set up the Visual Studio extension, see the last step of [Install on Windows](#install-on-windows).
 
+## Why LumiPilot
+
+- **Follows a goal through** — start a task with `/goal` and it keeps going on its own until the goal is met, it gets stuck, or it reaches a usage limit. When the AI says it is done, a separate review checks the work first and sends it back if something is missing.
+- **Change direction without stopping** — send a message while it works and it takes that into account, or queue the next request. Keep up to four conversations side by side.
+- **One browser for you and the AI** — sign in to a site yourself in the built-in browser, and the AI can continue in the same tab. The app does not store your site passwords.
+- **Picks up after a dropped connection** — results of tools that already ran are kept, so a retry continues from them instead of running them again.
+- **Careful with tokens** — re-reading an unchanged file does not add its text to the conversation again, long conversations are summarized with prompt caching in mind, and small jobs such as titles can use a cheaper model.
+- **Not tied to one AI company** — bring your own account or API key, or run local models with Ollama.
+
 ## Screenshots
 
 ### Coding sessions
