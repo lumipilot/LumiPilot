@@ -13,12 +13,12 @@ LumiPilot은 코딩과 일상 작업을 돕는 Windows 데스크톱 AI 어시스
 ## 다운로드
 
 <p align="center">
-  <a href="https://github.com/lumipilot/LumiPilot/releases/download/v1.0.26/LumiPilot-1.0.26-build3149-windows-x64-setup.exe"><img src="assets/download-windows.ko.svg" alt="Windows용 다운로드" width="300"></a>
-  <a href="https://github.com/lumipilot/LumiPilot/releases/download/android-v1.0.26/LumiPilot-1.0.26-build3149-android.apk"><img src="assets/download-android.ko.svg" alt="Android용 다운로드" width="300"></a>
+  <a href="https://github.com/lumipilot/LumiPilot/releases/download/v1.0.27/LumiPilot-1.0.27-build3226-windows-x64-setup.exe"><img src="assets/download-windows.ko.svg" alt="Windows용 다운로드" width="300"></a>
+  <a href="https://github.com/lumipilot/LumiPilot/releases/download/android-v1.0.27/LumiPilot-1.0.27-build3226-android.apk"><img src="assets/download-android.ko.svg" alt="Android용 다운로드" width="300"></a>
 </p>
 
 <p align="center">
-  <b>버전 1.0.26</b> · <a href="https://github.com/lumipilot/LumiPilot/releases/download/v1.0.26/LumiPilot-1.0.26-build3149-windows-x64.zip">Windows 포터블 ZIP</a> · <a href="#windows에-설치">설치 방법</a> · <a href="https://github.com/lumipilot/LumiPilot/releases">모든 버전</a>
+  <b>버전 1.0.27</b> · <a href="https://github.com/lumipilot/LumiPilot/releases/download/v1.0.27/LumiPilot-1.0.27-build3226-windows-x64.zip">Windows 포터블 ZIP</a> · <a href="#windows에-설치">설치 방법</a> · <a href="https://github.com/lumipilot/LumiPilot/releases">모든 버전</a>
 </p>
 
 ## Visual Studio 디버깅을 함께합니다

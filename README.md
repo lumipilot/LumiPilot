@@ -13,12 +13,12 @@ LumiPilot is a Windows desktop AI assistant for coding and everyday tasks. Choos
 ## Download
 
 <p align="center">
-  <a href="https://github.com/lumipilot/LumiPilot/releases/download/v1.0.26/LumiPilot-1.0.26-build3149-windows-x64-setup.exe"><img src="assets/download-windows.svg" alt="Download for Windows" width="300"></a>
-  <a href="https://github.com/lumipilot/LumiPilot/releases/download/android-v1.0.26/LumiPilot-1.0.26-build3149-android.apk"><img src="assets/download-android.svg" alt="Download for Android" width="300"></a>
+  <a href="https://github.com/lumipilot/LumiPilot/releases/download/v1.0.27/LumiPilot-1.0.27-build3226-windows-x64-setup.exe"><img src="assets/download-windows.svg" alt="Download for Windows" width="300"></a>
+  <a href="https://github.com/lumipilot/LumiPilot/releases/download/android-v1.0.27/LumiPilot-1.0.27-build3226-android.apk"><img src="assets/download-android.svg" alt="Download for Android" width="300"></a>
 </p>
 
 <p align="center">
-  <b>Version 1.0.26</b> · <a href="https://github.com/lumipilot/LumiPilot/releases/download/v1.0.26/LumiPilot-1.0.26-build3149-windows-x64.zip">Portable ZIP for Windows</a> · <a href="#install-on-windows">Install steps</a> · <a href="https://github.com/lumipilot/LumiPilot/releases">All releases</a>
+  <b>Version 1.0.27</b> · <a href="https://github.com/lumipilot/LumiPilot/releases/download/v1.0.27/LumiPilot-1.0.27-build3226-windows-x64.zip">Portable ZIP for Windows</a> · <a href="#install-on-windows">Install steps</a> · <a href="https://github.com/lumipilot/LumiPilot/releases">All releases</a>
 </p>
 
 ## Debugs with you in Visual Studio
