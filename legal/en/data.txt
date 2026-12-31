@@ -1,5 +1,5 @@
 LumiPilot Data Handling Notice
-Document version: 2026-11-05.1
+Document version: 2026-12-31.1
 Rights holder display name: LumiPilot
 Personal data and data handling contact: lumipilothelp@gmail.com
 Effective: from the date the release containing this document version is published. Operator: an individual developer (display name LumiPilot). If this notice changes, the document version is raised and you are asked to confirm again. This notice is not legal advice.
@@ -19,7 +19,7 @@ API keys and supported OAuth and MCP secrets use a separate credential storage l
 This does not mean that all conversations, attachments, logs, general settings and user files are encrypted. It is not a security boundary that protects against programs running with the same user permissions, memory after decryption, or separate storage by external programs. Credentials copied to another device or account may need to be entered again or require a new login.
 
 3. Information sent to models
-Requests are sent to the AI provider you selected or the server you configured. Depending on the feature and how the context is built, a request may include not only the current question but also system instructions, earlier conversation and summaries, attachments, images and screens, files read, search results and tool results. Automatic titles, compaction, scheduled tasks and character features may also call models depending on settings and execution conditions.
+Requests are sent to the AI provider you selected or the server you configured. Depending on the feature and how the context is built, a request may include not only the current question but also system instructions, earlier conversation and summaries, attachments, images and screens, files read, search results and tool results. Automatic titles, compaction, scheduled tasks and character features may also call models depending on settings and execution conditions. Conversation content is also sent to the lightweight model set for the chat after each reply by 'Suggest next message' (on by default) and, when you turn it on, before an approval card appears by automatic approval review (off by default). Automatic approval review also sends the action being reviewed and the contents of files needed to judge it. Both can be turned off in Settings > General.
 Ollama and custom servers also follow the configured address. Choosing a local server does not by itself block external communication by later web, MCP or integration tools.
 
 4. Transmissions by integrations, tools and the browser
